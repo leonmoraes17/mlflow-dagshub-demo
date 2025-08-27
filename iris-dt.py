@@ -7,7 +7,11 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.metrics import accuracy_score, confusion_matrix
 
-mlflow.set_tracking_uri('http://localhost:5000')
+import dagshub
+dagshub.init(repo_owner='leonmoraes17', repo_name='mlflow-dagshub-demo', mlflow=True)
+
+
+mlflow.set_tracking_uri('https://dagshub.com/leonmoraes17/mlflow-dagshub-demo.mlflow')
 
 iris = load_iris()
 X = iris.data

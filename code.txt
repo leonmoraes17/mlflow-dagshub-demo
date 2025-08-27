@@ -3,3 +3,32 @@ memebers can track our experiements.
 we log into Dagshub through github login
 
 1. create a git repo and then clone it on the local machine
+2. push the files to the github
+3. go to dagshub --> Create repo ---> connect to git ===> specific repo ---> Install--->connect repo
+4. go to REMOTE (green button) ---> Experiement tab and copy the url and code and keep it in notepad like shown below
+5. now copy the url and in the python file where set.tracking url code is we enter the URL there , this will connect to URL. in previous MLOPS where artifacts and 
+metadata was stored on our server, the set_tracking url was our local server url. 
+
+6. import dagshub
+dagshub.init(repo_owner='leonmoraes17', repo_name='mlflow-dagshub-demo', mlflow=True)
+ This CODE is got from the 4 step . paste in the python file.
+
+ 7. NOTe on REMOTRE button , green color on dagshub website, there is import MLflow UI. this will take us to the page where experiements are logged. 
+
+
+
+
+
+
+
+
+https://dagshub.com/leonmoraes17/mlflow-dagshub-demo.mlflow
+
+import dagshub
+dagshub.init(repo_owner='leonmoraes17', repo_name='mlflow-dagshub-demo', mlflow=True)
+
+import mlflow
+with mlflow.start_run():
+  mlflow.log_param('parameter name', 'value')
+  mlflow.log_metric('metric name', 1)
+
