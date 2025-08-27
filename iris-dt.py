@@ -38,7 +38,7 @@ with mlflow.start_run():
     # mlflow.log_param('n_estimators', n_estimartors)
 
     mlflow.log_artifact(__file__)
-    mlflow.sklearn.log_model(dt, "decision Tree")
+    # mlflow.sklearn.log_model(dt, "decision Tree")
     mlflow.set_tag('author', 'leon')
     mlflow.set_tag('model', 'decisiontree')
 
